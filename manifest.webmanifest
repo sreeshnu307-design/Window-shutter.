@@ -1,0 +1,11 @@
+{
+  "name": "Window Shutter",
+  "short_name": "Shutter",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "any",
+  "background_color": "#18234b",
+  "theme_color": "#18234b",
+  "description": "A playful full-screen window for mixing vocals and music."
+}
